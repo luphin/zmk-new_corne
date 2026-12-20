@@ -93,7 +93,7 @@ layers:
   - END
   - PG DN
   - '&deb_inc'
-  - {t: '$$mdi:transfer$$', type: trans}
+  - $$mdi:apple-keyboard-option$$
   - {t: '$$mdi:transfer$$', type: trans}
   - INS
   - {type: held}
